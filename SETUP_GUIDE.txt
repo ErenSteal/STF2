@@ -1,0 +1,33 @@
+========================================
+STF - KURULUM REHBERİ
+========================================
+
+ADIM 1: VCPKG KURULUMU
+-----------------------
+1. CMD'yi yönetici olarak açın
+2. cd C:\
+3. git clone https://github.com/Microsoft/vcpkg.git
+4. cd vcpkg
+5. .\bootstrap-vcpkg.bat
+6. .\vcpkg integrate install
+
+ADIM 2: KÜTÜPHANE KURULUMU  
+---------------------------
+.\vcpkg install glfw3:x64-windows
+.\vcpkg install opengl:x64-windows
+
+ADIM 3: IMGUI KURULUMU
+----------------------
+Proje klasöründe:
+git clone https://github.com/ocornut/imgui.git
+
+ADIM 4: DERLEME
+---------------
+build.bat dosyasına çift tıklayın
+
+ADIM 5: ÇALIŞTIRMA
+------------------
+run.bat dosyasına çift tıklayın
+
+⚠️ UYARI: Sadece eğitim amaçlıdır!
+========================================

@@ -1,0 +1,12 @@
+{
+  "m_pWeaponServices":      0x13D8,
+  "m_hActiveWeapon":        0x60,
+  "m_AttributeManager":     0x1378,
+  "m_Item":                 0x50,
+  "m_iItemDefinitionIndex": 0x1BA,
+  "m_nFallbackPaintKit":    0x1850,
+  "m_nFallbackSeed":        0x1854,
+  "m_flFallbackWear":       0x1858,
+  "m_nFallbackStatTrak":    0x185C,
+  "m_szCustomName":         0x2F8
+}

@@ -1,0 +1,360 @@
+# id name
+# Pistols
+3 Glock-18 | Candy Apple
+38 Glock-18 | Fade
+40 Glock-18 | Night
+48 Glock-18 | Dragon Tattoo
+159 Glock-18 | Brass
+278 Glock-18 | Blue Fissure
+353 Glock-18 | Water Elemental
+381 Glock-18 | Grinder
+437 Glock-18 | Twilight Galaxy
+479 Glock-18 | Bunsen Burner
+532 Glock-18 | Royal Legion
+586 Glock-18 | Wasteland Rebel
+607 Glock-18 | Weasel
+623 Glock-18 | Ironwork
+694 Glock-18 | Moonrise
+
+21 P2000 | Granite Marbleized
+32 P2000 | Silver
+71 P2000 | Scorpion
+95 P2000 | Grassland
+184 P2000 | Corticera
+211 P2000 | Ocean Foam
+275 P2000 | Red FragCam
+287 P2000 | Pulse
+357 P2000 | Ivory
+389 P2000 | Fire Elemental
+443 P2000 | Pathfinder
+485 P2000 | Handgun
+515 P2000 | Imperial
+591 P2000 | Imperial Dragon
+635 P2000 | Turf
+667 P2000 | Woodsman
+700 P2000 | Urban Hazard
+
+44 Five-SeveN | Case Hardened
+46 Five-SeveN | Contractor
+78 Five-SeveN | Forest Night
+141 Five-SeveN | Orange Peel
+151 Five-SeveN | Jungle
+210 Five-SeveN | Anodized Gunmetal
+223 Five-SeveN | Nightshade
+252 Five-SeveN | Silver Quartz
+274 Five-SeveN | Copper Galaxy
+352 Five-SeveN | Fowl Play
+387 Five-SeveN | Urban Hazard
+427 Five-SeveN | Monkey Business
+510 Five-SeveN | Triumvirate
+585 Five-SeveN | Violent Daimyo
+660 Five-SeveN | Hyper Beast
+
+162 Tec-9 | Splash
+179 Tec-9 | Nuclear Threat
+216 Tec-9 | Blue Titanium
+248 Tec-9 | Red Quartz
+264 Tec-9 | Sandstorm
+272 Tec-9 | Titanium Bit
+303 Tec-9 | Isaac
+374 Tec-9 | Toxic
+459 Tec-9 | Bamboo Forest
+463 Tec-9 | Terrace
+520 Tec-9 | Avalanche
+555 Tec-9 | Re-Entry
+614 Tec-9 | Fuel Injector
+671 Tec-9 | Cut Out
+684 Tec-9 | Cracked Opal
+
+27 P250 | Bone Mask
+34 P250 | Metallic DDPAT
+77 P250 | Boreal Forest
+162 P250 | Splash
+168 P250 | Nuclear Threat
+207 P250 | Facets
+219 P250 | Hive
+258 P250 | Mehndi
+271 P250 | Undertow
+295 P250 | Franklin
+358 P250 | Supernova
+388 P250 | Cartel
+404 P250 | Muertos
+426 P250 | Valence
+551 P250 | Asiimov
+592 P250 | Iron Clad
+650 P250 | Ripple
+678 P250 | See Ya Later
+
+12 Desert Eagle | Crimson Web
+17 Desert Eagle | Urban DDPAT
+37 Desert Eagle | Blaze
+40 Desert Eagle | Night
+61 Desert Eagle | Hypnotic
+90 Desert Eagle | Mudder
+185 Desert Eagle | Golden Koi
+231 Desert Eagle | Cobalt Disruption
+237 Desert Eagle | Urban Rubble
+296 Desert Eagle | Meteorite
+328 Desert Eagle | Hand Cannon
+351 Desert Eagle | Conspiracy
+397 Desert Eagle | Naga
+425 Desert Eagle | Bronze Deco
+468 Desert Eagle | Midnight Storm
+469 Desert Eagle | Sunset Storm Ichi
+470 Desert Eagle | Sunset Storm Ni
+527 Desert Eagle | Kumicho Dragon
+603 Desert Eagle | Directive
+645 Desert Eagle | Oxide Blaze
+
+28 Dual Berettas | Anodized Navy
+43 Dual Berettas | Stained
+47 Dual Berettas | Colony
+172 Dual Berettas | Black Limba
+220 Dual Berettas | Hemoglobin
+249 Dual Berettas | Cobalt Quartz
+261 Dual Berettas | Marina
+276 Dual Berettas | Panther
+307 Dual Berettas | Retribution
+330 Dual Berettas | Briar
+396 Dual Berettas | Urban Shock
+491 Dual Berettas | Duelist
+528 Dual Berettas | Cartel
+544 Dual Berettas | Ventilators
+625 Dual Berettas | Royal Consorts
+
+60 USP-S | Dark Water
+61 USP-S | Overgrowth
+217 USP-S | Blood Tiger
+221 USP-S | Serum
+236 USP-S | Night Ops
+277 USP-S | Stainless
+313 USP-S | Orion
+332 USP-S | Royal Blue
+339 USP-S | Caiman
+364 USP-S | Business Class
+454 USP-S | Para Green
+489 USP-S | Torque
+504 USP-S | Kill Confirmed
+540 USP-S | Lead Conduit
+637 USP-S | Cyrex
+653 USP-S | Neo-Noir
+657 USP-S | Blueprint
+705 USP-S | Cortex
+
+12 R8 Revolver | Crimson Web
+27 R8 Revolver | Bone Mask
+135 R8 Revolver | Urban Perforated
+136 R8 Revolver | Waves Perforated
+141 R8 Revolver | Orange Peel
+147 R8 Revolver | Jungle Dashed
+148 R8 Revolver | Sand Dashed
+149 R8 Revolver | Urban Dashed
+199 R8 Revolver | Dry Season
+522 R8 Revolver | Fade
+523 R8 Revolver | Amber Fade
+595 R8 Revolver | Reboot
+683 R8 Revolver | Llama Cannon
+701 R8 Revolver | Grip
+
+271 CZ75-Auto | Tigris
+315 CZ75-Auto | Poison Dart
+334 CZ75-Auto | Twist
+350 CZ75-Auto | Tigris
+435 CZ75-Auto | Pole Position
+453 CZ75-Auto | Emerald
+602 CZ75-Auto | Imprint
+622 CZ75-Auto | Polymer
+643 CZ75-Auto | Xiangliu
+687 CZ75-Auto | Tacticat
+
+# Rifles - AK-47
+14 AK-47 | Red Laminate
+44 AK-47 | Case Hardened
+72 AK-47 | Safari Mesh
+122 AK-47 | Jungle Spray
+170 AK-47 | Predator
+180 AK-47 | Fire Serpent
+226 AK-47 | Blue Laminate
+282 AK-47 | Redline
+300 AK-47 | Emerald Pinstripe
+302 AK-47 | Vulcan
+316 AK-47 | Jaguar
+340 AK-47 | Jet Set
+341 AK-47 | First Class
+380 AK-47 | Wasteland Rebel
+394 AK-47 | Cartel
+422 AK-47 | Elite Build
+456 AK-47 | Hydroponic
+474 AK-47 | Aquamarine Revenge
+490 AK-47 | Frontside Misty
+506 AK-47 | Point Disarray
+524 AK-47 | Fuel Injector
+600 AK-47 | Neon Revolution
+639 AK-47 | Bloodsport
+656 AK-47 | Orbit Mk01
+675 AK-47 | The Empress
+
+# Rifles - AWP
+30 AWP | Safari Mesh
+60 AWP | Lightning Strike
+181 AWP | BOOM
+259 AWP | Graphite
+279 AWP | Asiimov
+344 AWP | Redline
+395 AWP | Electric Hive
+451 AWP | Pit Viper
+475 AWP | Hyper Beast
+507 AWP | Medusa
+640 AWP | Fever Dream
+695 AWP | Oni Taiji
+
+# Rifles - M4A4 / M4A1-S
+16 M4A1-S | Knight
+102 M4A1-S | Guardian
+164 M4A4 | Howl
+215 M4A4 | Griffin
+246 M4A4 | Asiimov
+255 M4A4 | Desert-Strike
+309 M4A4 | Cyrex
+430 M4A1-S | Royal Paladin
+548 M4A1-S | Buzz Kill
+588 M4A1-S | Mecha Industries
+633 M4A1-S | Decimator
+681 M4A4 | Hellfire
+
+# Rifles - Diğer
+9 AUG | Bengal Tiger
+24 FAMAS | Contrast Spray
+194 FAMAS | Doomkitty
+260 FAMAS | Hexane
+371 FAMAS | Pulse
+529 FAMAS | Neural Net
+10 SG 553 | Bulldozer
+39 SG 553 | Desert Storm
+287 SG 553 | Pulse
+39 SSG 08 | Blue Spruce
+96 SSG 08 | Tropical Storm
+304 SSG 08 | Abyss
+319 SSG 08 | Slashed
+624 SSG 08 | Dragonfire
+
+# SMGs
+17 MAC-10 | Candy Apple
+32 MAC-10 | Silver
+72 MAC-10 | Safari Mesh
+310 MAC-10 | Neon Rider
+433 MAC-10 | Malachite
+498 MAC-10 | Rangeen
+568 MAC-10 | Last Dive
+
+14 MP7 | Skulls
+34 MP7 | Groundwater
+202 MP7 | Ocean Foam
+253 MP7 | Urban Hazard
+481 MP7 | Armor Core
+500 MP7 | Nemesis
+
+39 MP9 | Ruby Poison Dart
+262 MP9 | Rose Iron
+482 MP9 | Pandora's Box
+488 MP9 | Bulldozer
+609 MP9 | Airlock
+
+229 UMP-45 | Bone Pile
+240 UMP-45 | Blaze
+319 UMP-45 | Corporal
+364 UMP-45 | Labyrinth
+515 UMP-45 | Primal Saber
+693 UMP-45 | Scaffold
+
+19 P90 | Storm
+33 P90 | Scorched
+148 P90 | Death by Kitty
+246 P90 | Asiimov
+359 P90 | Emerald Dragon
+486 P90 | Elite Build
+611 P90 | Shallow Grave
+
+26 PP-Bizon | Urban Dashed
+92 PP-Bizon | Brass
+157 PP-Bizon | Irradiated Alert
+306 PP-Bizon | Antique
+508 PP-Bizon | Fuel Rod
+542 PP-Bizon | Judgement of Anubis
+
+# Heavy
+35 Nova | Candy Apple
+73 Nova | Sand Dune
+107 Nova | Modern Hunter
+255 Nova | Desert-Strike
+356 Nova | Bloomstick
+537 Nova | Hyper Beast
+
+25 XM1014 | Blue Steel
+96 XM1014 | Jungle
+201 XM1014 | Urban Perforated
+393 XM1014 | Tranquility
+521 XM1014 | Heaven Guard
+
+29 Sawed-Off | Snake Camo
+148 Sawed-Off | Full Stop
+256 Sawed-Off | The Kraken
+381 Sawed-Off | Highwayman
+638 Sawed-Off | Wasteland Princess
+
+27 MAG-7 | Metallic DDPAT
+39 MAG-7 | Storm
+73 MAG-7 | Sand Dune
+39 MAG-7 | Heat
+462 MAG-7 | Firestarter
+610 MAG-7 | Petroglyph
+
+14 M249 | Contrast Spray
+40 M249 | Night Ops
+202 M249 | Magma
+402 M249 | System Lock
+648 M249 | Nebula Crusader
+
+28 Negev | Anodized Navy
+90 Negev | CaliCamo
+308 Negev | Terrain
+517 Negev | Loudmouth
+763 Negev | Power Loader
+
+# Knives (pattern IDs paylaşımlı)
+38 Knife | Fade
+59 Knife | Case Hardened
+12 Knife | Crimson Web
+70 Knife | Blue Steel
+71 Knife | Stained
+77 Knife | Boreal Forest
+98 Knife | Safari Mesh
+143 Knife | Urban Masked
+410 Knife | Tiger Tooth
+413 Knife | Damascus Steel
+414 Knife | Damascus Steel
+415 Knife | Slaughter
+417 Knife | Rust Coat
+418 Knife | Doppler Ruby
+419 Knife | Doppler Sapphire
+420 Knife | Doppler Black Pearl
+421 Knife | Doppler Phase1
+422 Knife | Doppler Phase2
+423 Knife | Doppler Phase3
+424 Knife | Doppler Phase4
+568 Knife | Gamma Doppler
+
+# Gloves
+10006 Sport Gloves | Bronze Morph
+10007 Driver Gloves | Crimson Weave
+10008 Driver Gloves | Lunar Weave
+10009 Driver Gloves | Diamondback
+10010 Hand Wraps | Leather
+10013 Hand Wraps | Slaughter
+10015 Bloodhound Gloves | Snakebite
+10016 Bloodhound Gloves | Bronzed
+10018 Sport Gloves | Superconductor
+10019 Sport Gloves | Arid
+10021 Specialist Gloves | Crimson Kimono
+10024 Sport Gloves | Vice
+10035 Sport Gloves | Omega

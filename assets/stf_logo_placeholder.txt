@@ -1,0 +1,7 @@
+Place your STF logo image here as:
+stf_logo.png
+
+Example full path:
+C:\STF2\assets\stf_logo.png
+
+Supported format: PNG (recommended size around 256x256 or 512x512)
